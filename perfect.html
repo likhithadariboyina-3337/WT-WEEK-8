@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+    let n = 6;
+    let sum = 0;
+    for (let i = 1; i < n; i++) {
+        if (n % i == 0) {
+            sum = sum + i;
+        }
+    }
+    if (sum == n) {
+        document.write("Perfect Number");
+    }
+            else  {
+        document.write("Not a Perfect Number");
+    }
+</script>
+</body>
+</html>
